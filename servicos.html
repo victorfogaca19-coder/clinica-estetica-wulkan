@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serviços – Clínica Wulkan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="logo-mark">W</div>
+    Clínica <span>Wulkan</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="clinica.html">A Clínica</a></li>
+    <li><a href="servicos.html" class="active">Serviços</a></li>
+    <li><a href="medico.html">Dr. Wulkan</a></li>
+    <li><a href="estetica.html">Estética</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+  <a href="https://wa.me/5511967702768?text=Ola%20gostaria%20de%20agendar%20uma%20consulta." class="nav-cta" target="_blank">Agendar Consulta</a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="clinica.html">A Clínica</a>
+  <a href="servicos.html">Serviços</a>
+  <a href="medico.html">Dr. Wulkan</a>
+  <a href="estetica.html">Estética</a>
+  <a href="contato.html">Contato</a>
+  <a href="https://wa.me/5511967702768" target="_blank">WhatsApp</a>
+</div>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="section-tag">Serviços</div>
+    <h1>Procedimentos &amp; <em>Especialidades</em></h1>
+    <p class="page-hero-desc">Da estética facial ao tratamento clínico, oferecemos um amplo portfólio com tecnologia de ponta e supervisão médica em cada procedimento.</p>
+  </div>
+</div>
+
+<section class="servicos">
+  <div class="container">
+    <div class="tabs-header">
+      <button class="tab-btn active" onclick="switchTab(event,'facial')">Estética Facial</button>
+      <button class="tab-btn" onclick="switchTab(event,'corporal')">Estética Corporal</button>
+      <button class="tab-btn" onclick="switchTab(event,'injetaveis')">Injetáveis</button>
+      <button class="tab-btn" onclick="switchTab(event,'laser')">Laser & Tecnologia</button>
+      <button class="tab-btn" onclick="switchTab(event,'doencas')">Dermatologia Clínica</button>
+    </div>
+
+    <div class="tab-panel active" id="tab-facial">
+      <div class="services-grid">
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="5"/><path d="M3 21v-1a8 8 0 0116 0v1"/></svg></div><h4>Limpeza de Pele</h4><p>Remoção de impurezas, cravos e células mortas com resultado imediato.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/></svg></div><h4>Peelings Químicos</h4><p>Renovação celular com peelings combinados para manchas, rugas e acne.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4>Microagulhamento</h4><p>Estimula colágeno, melhora cicatrizes e rejuvenesce a pele.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div><h4>Radiofrequência Facial</h4><p>Tratamento de flacidez e rugas com energia térmica controlada.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><h4>Ultraformer MPT</h4><p>Ultrassom microfocado para flacidez facial e corporal sem cirurgia.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2"/></svg></div><h4>Skinbooster</h4><p>Ácido hialurônico injetável para hidratação profunda e luminosidade.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/></svg></div><h4>Tratamento de Rugas</h4><p>Protocolos combinados para suavizar e prevenir linhas de expressão.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div><h4>Cicatriz de Acne</h4><p>Combinação de lasers, peelings e microagulhamento para cicatrizes.</p></div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-corporal">
+      <div class="services-grid">
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/></svg></div><h4>Tratamento de Celulite</h4><p>Protocolos avançados com bioestimuladores, carboxiterapia e ultrassom.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><h4>Redução de Medidas</h4><p>Tratamento de gordura localizada com tecnologias não invasivas.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4>Tratamento de Estrias</h4><p>Protocolo completo com laser, microagulhamento e peelings.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="10" rx="2"/></svg></div><h4>Radiofrequência Corporal</h4><p>Firmeza e redução de gordura localizada com energia controlada.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="5"/><path d="M3 21v-1a8 8 0 0116 0v1"/></svg></div><h4>Escleroterapia – Varizes</h4><p>Secagem de vasinhos e varizes com laser e escleroterapia.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2"/></svg></div><h4>Clínica de Emagrecimento</h4><p>Acompanhamento médico para perda de peso saudável e sustentável.</p></div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-injetaveis">
+      <div class="services-grid">
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/></svg></div><h4>Toxina Botulínica</h4><p>Botox para rugas de expressão e hiperidrose (suor excessivo).</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div><h4>Preenchimento – Ácido Hialurônico</h4><p>Restylane, Juvederm e MD Codes para harmonização facial completa.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg></div><h4>Bioestimuladores</h4><p>Sculptra e Radiesse para estimular colágeno e tratar flacidez.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><h4>Harmonização Facial</h4><p>Protocolo completo com MD Codes, Profhilo e HarmonyCa.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/></svg></div><h4>Profhilo</h4><p>Bioremodelador para biohidratação profunda e firmeza da pele.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="10" rx="2"/></svg></div><h4>Desoxicolato para Papada</h4><p>Injeção para dissolução de gordura localizada na região submandibular.</p></div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-laser">
+      <div class="services-grid">
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2"/></svg></div><h4>Depilação à Laser</h4><p>Soprano Titanium – o melhor laser de depilação do mundo, indolor e eficaz.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><h4>Laser CO₂ Fracionado</h4><p>Rejuvenescimento profundo, cicatrizes e melhora de textura da pele.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h4>Luz Intensa Pulsada</h4><p>Manchas, vasinhos e rejuvenescimento global da pele.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/></svg></div><h4>ENDOLASER / Endolift</h4><p>Laser subcutâneo para flacidez e contorno facial. Centro de referência.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="10" rx="2"/></svg></div><h4>Lavieen BB Laser 1927nm</h4><p>Laser de última geração para pigmentação, poros e textura.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/></svg></div><h4>Remoção de Tatuagem</h4><p>Laser Q-Switched para remoção segura e eficaz de tatuagens.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4>Volformer / Volnewmer</h4><p>Radiofrequência avançada para remodelação facial e corporal.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/></svg></div><h4>Laser para Micoses de Unha</h4><p>Tratamento eficaz de onicomicose com laser sem efeitos colaterais.</p></div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-doencas">
+      <div class="services-grid">
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4>Acne</h4><p>Tratamento clínico e estético completo para todos os graus de acne.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg></div><h4>Melasma</h4><p>Ambulatório especializado com protocolos de alta eficácia para manchas.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div><h4>Câncer de Pele</h4><p>Centro de diagnóstico e tratamento com dermatoscopia especializada.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/></svg></div><h4>Alopecia / Queda de Cabelo</h4><p>Ambulatório de cabelo com tratamentos clínicos e laser para alopecia.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="10" rx="2"/></svg></div><h4>Dermatite Atópica</h4><p>Acompanhamento especializado para controle da dermatite e eczema.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="5"/><path d="M3 21v-1a8 8 0 0116 0v1"/></svg></div><h4>Vitiligo</h4><p>Tratamentos modernos incluindo fototerapia e laser para repigmentação.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div><h4>Hiperidrose</h4><p>Suor excessivo tratado com toxina botulínica com resultado rápido.</p></div>
+        <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h4>Queloides e Cicatrizes</h4><p>Protocolos injetáveis e laser para redução de queloides e cicatrizes.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      Clínica Wulkan®
+      <span>Fundada em 1975 · São Paulo · Osasco · Alphaville</span>
+    </div>
+    <div class="footer-crm">Dr. Claudio Wulkan · CRM-SP 90.579 · RQE 39944</div>
+    <div class="footer-social">
+      <a href="https://www.facebook.com/ClinicaWulkan/" class="social-link" target="_blank" aria-label="Facebook">f</a>
+      <a href="https://www.instagram.com/clinicawulkan.dermatologia/" class="social-link" target="_blank" aria-label="Instagram">ig</a>
+      <a href="https://www.youtube.com/@drclaudiowulkan" class="social-link" target="_blank" aria-label="YouTube">yt</a>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo">
+  <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
